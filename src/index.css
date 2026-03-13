@@ -1,0 +1,9 @@
+@import './2024_FED_API_Skills_Test.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Manrope', sans-serif;
+}
